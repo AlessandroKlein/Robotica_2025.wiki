@@ -35,4 +35,3 @@ ros2 run rviz2 rviz2
 ---
 
 **Nota:** Asegúrate de tener instalados los paquetes necesarios (`tf2_ros`, `rqt_tf_tree`, `rviz2`) antes de ejecutar los comandos.
-```
