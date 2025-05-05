@@ -1,5 +1,5 @@
 
-# Wiki Completa de ROS2: Parámetros, Launch Files y Logging
+# Parámetros, Launch Files y Logging
 
 ## 1. Gestión de Parámetros en rclpy
 
