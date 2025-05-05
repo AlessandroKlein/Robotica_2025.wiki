@@ -1,4 +1,4 @@
-```markdown
+
 # Transformaciones Estáticas en ROS2
 
 ## ¿Qué es una transformación estática?
@@ -81,9 +81,8 @@ def generate_launch_description():
 ⚠️ **Advertencia**: No uses transformaciones estáticas para componentes móviles. Para esos casos, utiliza nodos dinámicos con `tf2_ros.TransformBroadcaster`. 
 
 📌 **Documentación oficial**: [TF2 Static Transform Publisher](http://wiki.ros.org/tf2_ros#static_transform_publisher)
-``` 
 
-Este contenido proporciona una guía completa con ejemplos prácticos, integración en sistemas reales y advertencias clave. Se estructura para facilitar la consulta rápida en una wiki técnica.
+
 
 ___
 
