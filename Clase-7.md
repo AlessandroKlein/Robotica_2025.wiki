@@ -2,7 +2,8 @@
 # Transformaciones Estáticas en ROS2
 
 ## ¿Qué es una transformación estática?
-Una transformación estática define una relación **fija** entre dos marcos de referencia (frames) en el sistema TF de ROS2. Es útil para:
+Una transformación estática define una relación **fija** 
+entre dos marcos de referencia (frames) en el sistema TF de ROS2. Es útil para:
 - Posicionar sensores o componentes que no se mueven respecto a la base del robot (ej: cámaras fijas, LiDAR).
 - Establecer relaciones entre marcos que no cambian durante la operación del robot.
 
