@@ -1,7 +1,3 @@
-# Wiki: Uso y Creación de un Proyecto con `URDF`, `XACRO`, `tf2` y `roslaunch` en ROS 2
-
----
-
 ## **1. Introducción**  
 Este tutorial explica cómo crear un proyecto en ROS 2 utilizando **URDF** (Universal Robot Description Format), **XACRO** (macro-lenguaje para simplificar URDF), **`tf2`** (sistema de transformaciones) y **`roslaunch`** (para iniciar paquetes y nodos).  
 
