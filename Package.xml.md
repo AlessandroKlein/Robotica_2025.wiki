@@ -10,5 +10,7 @@ Las etiquetas `<exec_depend>` y `<depend>` deben incluirse en el archivo `packag
 <depend>python3-transforms3d</depend>
 <depend>geometry_msgs</depend>
 <exec_depend>python3-numpy</exec_depend>
+<exec_depend>launch</exec_depend>
+<exec_depend>launch_ros</exec_depend>
 ```  
 Estas dependencias garantizan que ROS 2 instale los paquetes necesarios durante la construcción e instalación del paquete .
