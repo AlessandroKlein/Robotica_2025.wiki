@@ -1,4 +1,4 @@
-# Wiki: Uso y Creación de un Proyecto con URDF, XACRO, `tf2` y `roslaunch` en ROS 2
+# Wiki: Uso y Creación de un Proyecto con `URDF`, `XACRO`, `tf2` y `roslaunch` en ROS 2
 
 ---
 
